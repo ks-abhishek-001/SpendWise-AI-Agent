@@ -27,3 +27,4 @@ Create a public repository named `SpendWise-AI-Agent` and upload project files. 
 
 ## Limitations
 The training dataset is small and predictions can be wrong. Review categories and expand the dataset before relying on the results. This is an educational tool, not a bank-connected service or financial adviser.
+This project was developed using Python, Streamlit, and Machine Learning.
